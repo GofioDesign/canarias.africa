@@ -176,10 +176,16 @@
    "motivo": "estrato semanal",
    "fecha": "2026-12-09T03:47:08+00:00",
    "wayback": "https://web.archive.org/web/20261209034721/https://canarias.africa/"
+  },
+  {
+   "url": "https://canarias.africa/",
+   "motivo": "estrato semanal",
+   "fecha": "2026-12-16T05:54:57+00:00",
+   "wayback": "https://web.archive.org/web/20261216055505/https://canarias.africa/"
   }
  ],
  "pendientes": [],
  "obras": {},
- "ultimo_commit": "876b852dbb6c95c19630ab6710bf9a0c5a35442a",
- "actualizado": "2026-12-09T03:47:08+00:00"
+ "ultimo_commit": "2602e30376db39e1194993c90924a478fd51006f",
+ "actualizado": "2026-12-16T05:54:57+00:00"
 }
